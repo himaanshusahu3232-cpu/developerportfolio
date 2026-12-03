@@ -1,0 +1,2 @@
+Decimal 75 to Binary: 1001011
+Binary 110101 to Decimal: 53
