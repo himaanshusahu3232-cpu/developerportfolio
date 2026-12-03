@@ -2,254 +2,320 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Himanshu Sahu | Developer Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Himanshu Sahu | Developer Portfolio</title>
 
-<style>
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
 
-body {
-    font-family: Arial, sans-serif;
-    background: #f4f7fb;
-    color: #263238;
-    line-height: 1.7;
-    max-width: 900px;
-    margin: 40px auto;
-    padding: 0 24px;
-}
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+            line-height: 1.7;
+        }
 
-header {
-    border-bottom: 4px solid #1f4e79;
-    padding-bottom: 22px;
-    margin-bottom: 30px;
-}
+        header {
+            background: #111827;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
 
-h1 {
-    color: #1f4e79;
-    font-size: 2rem;
-}
+        header h2 {
+            color: #38bdf8;
+        }
 
-h2 {
-    color: #2e75b6;
-    font-size: 1.2rem;
-    margin: 32px 0 14px;
-    padding-left: 12px;
-    border-left: 5px solid #2e75b6;
-}
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+            font-size: 14px;
+        }
 
-.badge {
-    display: inline-block;
-    background: #1f4e79;
-    color: white;
-    padding: 4px 14px;
-    border-radius: 16px;
-    font-size: 13px;
-    margin: 5px 4px 0 0;
-}
+        nav a:hover {
+            color: #38bdf8;
+        }
 
-.card {
-    background: white;
-    border: 1px solid #d0d8e4;
-    border-radius: 8px;
-    padding: 20px;
-    margin: 14px 0;
-}
+        section {
+            padding: 65px 8%;
+        }
 
-.card h3 {
-    color: #1f4e79;
-    margin-bottom: 8px;
-}
+        .hero {
+            min-height: 75vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+        }
 
-a {
-    color: #2673b8;
-    text-decoration: none;
-}
+        .hero h1 {
+            font-size: clamp(35px, 6vw, 58px);
+            margin-bottom: 15px;
+        }
 
-a:hover {
-    text-decoration: underline;
-}
+        .hero h1 span {
+            color: #38bdf8;
+        }
 
-table {
-    width: 100%;
-    border-collapse: collapse;
-    margin: 14px 0;
-    background: white;
-}
+        .hero p {
+            max-width: 650px;
+            color: #cbd5e1;
+            font-size: 18px;
+        }
 
-th {
-    background: #1f4e79;
-    color: white;
-    padding: 12px;
-    text-align: left;
-}
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 22px;
+            background: #0284c7;
+            color: white;
+            border-radius: 7px;
+            text-decoration: none;
+        }
 
-td {
-    padding: 10px 12px;
-    border-bottom: 1px solid #ddd;
-}
+        .btn:hover {
+            background: #0369a1;
+        }
 
-footer {
-    margin-top: 48px;
-    padding-top: 18px;
-    border-top: 1px solid #ddd;
-    text-align: center;
-    color: #777;
-    font-size: 13px;
-}
-</style>
+        .section-title {
+            font-size: 30px;
+            color: #38bdf8;
+            margin-bottom: 25px;
+        }
+
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 22px;
+            border-radius: 12px;
+            border: 1px solid #334155;
+        }
+
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #cbd5e1;
+        }
+
+        .skills span {
+            display: inline-block;
+            background: #1e293b;
+            border: 1px solid #334155;
+            padding: 9px 16px;
+            margin: 6px;
+            border-radius: 20px;
+        }
+
+        a {
+            color: #38bdf8;
+        }
+
+        .contact a {
+            display: inline-block;
+            margin: 8px 12px 8px 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #111827;
+            color: #94a3b8;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                justify-content: center;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            section {
+                padding: 45px 6%;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
 <header>
-<h1>Hi, I am Himanshu Sahu 👋</h1>
-<p>B.Tech CSE Student • K.R. Mangalam University, Gurugram • Batch 2024–28</p>
-
-<div style="margin-top:12px;">
-<span class="badge">Python</span>
-<span class="badge">HTML</span>
-<span class="badge">CSS</span>
-<span class="badge">JavaScript</span>
-<span class="badge">Git & GitHub</span>
-<span class="badge">Linux</span>
-</div>
+    <h2>Himanshu Sahu</h2>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#contact">Contact</a>
+    </nav>
 </header>
 
-<h2>About Me</h2>
-<p>
-I am a Computer Science Engineering student interested in
-software development and web technologies. I enjoy building
-practical projects and improving my programming skills.
-My goal is to become a skilled Full-Stack Developer.
-</p>
+<section class="hero">
+    <h1>Hello, I'm <span>Himanshu Sahu</span></h1>
+    <h2>B.Tech CSE Student | Aspiring Software Developer</h2>
+    <p>
+        I am a Computer Science student at K.R. Mangalam University,
+        interested in programming, web development and software engineering.
+        I enjoy learning new technologies and building practical projects.
+    </p>
+    <a class="btn" href="#projects">Explore My Projects</a>
+</section>
 
-<h2>Featured Projects</h2>
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="card">
+        <p>
+            I am Himanshu Sahu, a B.Tech Computer Science student at
+            K.R. Mangalam University, Gurugram.
+            I am developing my skills in Python, HTML, CSS, JavaScript
+            and problem solving. My goal is to become a skilled
+            software developer by building real-world projects.
+        </p>
+    </div>
+</section>
 
-<div class="card">
-<h3>1. Calculator Web Application</h3>
-<p>A simple calculator supporting arithmetic operations,
-percentage, clear and delete functionality.</p>
-<strong>Tech Stack:</strong> HTML, CSS, JavaScript
-</div>
+<section id="projects">
+    <h2 class="section-title">Featured Projects</h2>
 
-<div class="card">
-<h3>2. Personal Portfolio Website</h3>
-<p>A personal website showcasing my skills, projects and
-developer profile.</p>
-<strong>Tech Stack:</strong> HTML, CSS
-</div>
+    <div class="card-container">
+        <div class="card">
+            <h3>Calculator</h3>
+            <p>A basic calculator project using HTML, CSS and JavaScript.</p>
+        </div>
 
-<div class="card">
-<h3>3. Stopwatch Application</h3>
-<p>A stopwatch with start, stop and reset functionality.</p>
-<strong>Tech Stack:</strong> HTML, CSS, JavaScript
-</div>
+        <div class="card">
+            <h3>Portfolio Website</h3>
+            <p>A personal portfolio website to showcase my skills and projects.</p>
+        </div>
 
-<div class="card">
-<h3>4. Weather Website</h3>
-<p>A weather website project designed to display weather
-information using web technologies.</p>
-<strong>Tech Stack:</strong> HTML, CSS, JavaScript
-</div>
+        <div class="card">
+            <h3>Stopwatch</h3>
+            <p>A stopwatch application with start, stop and reset features.</p>
+        </div>
 
-<div class="card">
-<h3>5. CSE103 Lab – GitHub Collaboration & API Interaction</h3>
-<p>Lab work covering Git workflows, Linux shell scripting,
-Markdown documentation and REST API interaction.</p>
-<strong>Tech Stack:</strong> Python, Bash, Git, GitHub
-<br>
-<a href="https://github.com/himaanshusahu3232-cpu/cse103-lab-LAB3">
-View Repository on GitHub →
-</a>
-</div>
+        <div class="card">
+            <h3>Weather Website</h3>
+            <p>A weather website project created to practise web development.</p>
+        </div>
 
-<div class="card">
-<h3>6. Developer Portfolio Index</h3>
-<p>A centralised index of my repositories, learning roadmap
-and coding platform progress tracker.</p>
-<strong>Tech Stack:</strong> Markdown, HTML, CSS, GitHub Pages
-<br>
-<a href="https://github.com/himaanshusahu3232-cpu/developer-portfolio">
-View Repository on GitHub →
-</a>
-</div>
+        <div class="card">
+            <h3>CSE103 Lab Project</h3>
+            <p>Programming and practical work completed as part of my coursework.</p>
+        </div>
 
-<h2>Technical Skills</h2>
+        <div class="card">
+            <h3>Student Management System</h3>
+            <p>A learning project idea for managing student information.</p>
+        </div>
+    </div>
+</section>
 
-<table>
-<tr>
-<th>Category</th>
-<th>Technologies</th>
-</tr>
-<tr>
-<td>Languages</td>
-<td>Python, HTML, CSS, JavaScript</td>
-</tr>
-<tr>
-<td>Tools</td>
-<td>Git, GitHub, VS Code, Linux Terminal</td>
-</tr>
-<tr>
-<td>Platforms</td>
-<td>HackerRank, LeetCode, freeCodeCamp</td>
-</tr>
-<tr>
-<td>Interests</td>
-<td>Web Development, Software Development</td>
-</tr>
-</table>
+<section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="skills">
+        <span>Python</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Git</span>
+        <span>GitHub</span>
+        <span>Linux Basics</span>
+        <span>Problem Solving</span>
+    </div>
+</section>
 
-<h2>Certifications & Progress</h2>
-<div class="card">
-<p>
-<strong>HackerRank Python Basic</strong> —
-<a href="https://www.hackerrank.com/certificates/d54f0b117680">
-View Certificate
-</a>
-</p>
-<p>
-<strong>freeCodeCamp Responsive Web Design</strong> —
-<a href="https://www.freecodecamp.org/certification/jdklh/responsive-web-design">
-View Certificate
-</a>
-</p>
-<p><strong>LeetCode:</strong> Two Sum and Palindrome Number attempted.</p>
-</div>
+<section id="certificates">
+    <h2 class="section-title">Certifications & Achievements</h2>
 
-<h2>Learning Roadmap</h2>
-<p>
-I am following a structured six-semester learning roadmap
-covering Computer Science fundamentals, databases, web
-development and Full-Stack Development.
-</p>
-<p>
-<a href="https://github.com/himaanshusahu3232-cpu/developer-portfolio/blob/main/LEARNING_ROADMAP.md">
-View My Learning Roadmap →
-</a>
-</p>
+    <div class="card-container">
+        <div class="card">
+            <h3>HackerRank Python Basic</h3>
+            <p>Python Basic certification.</p>
+            <a href="https://www.hackerrank.com/profile/h260101010301"
+               target="_blank">View HackerRank Profile</a>
+        </div>
 
-<h2>Contact</h2>
-<p>GitHub:
-<a href="https://github.com/himaanshusahu3232-cpu">
-github.com/himaanshusahu3232-cpu
-</a>
-</p>
+        <div class="card">
+            <h3>freeCodeCamp Responsive Web Design</h3>
+            <p>Responsive Web Design certification.</p>
+            <a href="https://www.freecodecamp.org/certification/jdklh/responsive-web-design"
+               target="_blank">View Certificate</a>
+        </div>
 
-<p>LinkedIn:
-<a href="https://www.linkedin.com/in/himanshu-sahu-4b3645439/">
-View LinkedIn Profile
-</a>
-</p>
+        <div class="card">
+            <h3>LeetCode Practice</h3>
+            <p>Two Sum and Palindrome Number completed.</p>
+            <a href="https://leetcode.com/u/himaanshusahu3232/"
+               target="_blank">View LeetCode Profile</a>
+        </div>
+    </div>
+</section>
+
+<section id="roadmap">
+    <h2 class="section-title">Learning Roadmap</h2>
+    <div class="card">
+        <h3>My Development Goals</h3>
+        <p>• Strengthen Python and programming fundamentals.</p>
+        <p>• Improve Data Structures and Algorithms.</p>
+        <p>• Learn HTML, CSS and JavaScript.</p>
+        <p>• Practise Git and GitHub.</p>
+        <p>• Build full-stack development projects.</p>
+        <p>• Prepare for internships and software development roles.</p>
+        <p>
+            <a href="LEARNING_ROADMAP.md" target="_blank">
+                View Full Learning Roadmap
+            </a>
+        </p>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2 class="section-title">Contact & Profiles</h2>
+
+    <div class="card">
+        <p>Connect with me through these platforms:</p>
+
+        <a href="https://github.com/himaanshusahu3232-cpu"
+           target="_blank">GitHub</a>
+
+        <a href="https://www.linkedin.com/in/himanshu-sahu-4b3645439/"
+           target="_blank">LinkedIn</a>
+
+        <a href="https://leetcode.com/u/himaanshusahu3232/"
+           target="_blank">LeetCode</a>
+
+        <a href="https://www.hackerrank.com/profile/h260101010301"
+           target="_blank">HackerRank</a>
+    </div>
+</section>
 
 <footer>
-Built with HTML & CSS • Hosted on GitHub Pages
-<br>
-© 2026 Himanshu Sahu
+    <p>© 2026 Himanshu Sahu | Personal Developer Portfolio</p>
 </footer>
 
 </body>
