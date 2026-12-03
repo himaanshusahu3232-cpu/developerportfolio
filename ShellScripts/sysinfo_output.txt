@@ -1,0 +1,24 @@
+======================================
+       SYSTEM INFORMATION REPORT
+======================================
+Name: Himanshu Sahu
+Roll Number: 2601010301
+Date: Thu Dec  3 11:14:37 PM IST 2026
+
+CPU MODEL AND CORES
+CPU(s):                                  2
+Model name:                              Intel(R) Core(TM) 5 210H
+
+MEMORY INFORMATION
+Total Memory: 3.3Gi
+Used Memory: 1.9Gi
+
+TOP 3 PROCESSES BY CPU USAGE
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+himansh+    8563  400  0.1  21320  4924 pts/0    R+   23:14   0:00 ps aux --sort=-%cpu
+himansh+    3988 18.0 14.1 12183352 483928 ?     Sl   22:35   6:59 /snap/firefox/8763/usr/lib/firefox/firefox
+himansh+    2810 17.0  3.9 3880636 136680 ?      Ssl  22:34   6:47 /usr/bin/gnome-shell --mode=ubuntu
+
+======================================
+Report generated successfully.
+======================================
